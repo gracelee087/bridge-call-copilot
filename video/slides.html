@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Bridge — demo video slides</title>
+<style>
+  /* Each <section> is one 1280x720 scene. The URL hash picks the scene and the build step: #n1-2 = scene n1, step 2.
+     Elements with data-from="k" appear from step k; data-only="k" appear only at step k. */
+  :root { --bg: #f6f7f9; --ink: #1d2330; --muted: #6b7385; --line: #e3e6ec; --accent: #2f6fed; --bridge: #7b4fd6; --warn: #d97706; --ok: #15905a; --bad: #d93a3a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: var(--bg); color: var(--ink); font-family: "Segoe UI", system-ui, sans-serif; }
+  section { display: none; position: absolute; inset: 0; padding: 64px 88px; }
+  section.on { display: block; }
+  .off { visibility: hidden; }
+  .gone { display: none !important; }
+  .kicker { font-size: 20px; letter-spacing: .14em; text-transform: uppercase; color: var(--bridge); font-weight: 700; margin-bottom: 18px; }
+  h1 { font-size: 60px; line-height: 1.12; margin: 0 0 18px; letter-spacing: -.01em; }
+  h2 { font-size: 44px; line-height: 1.15; margin: 0 0 14px; }
+  p.lead { font-size: 30px; line-height: 1.35; color: var(--muted); margin: 0; }
+  .src { position: absolute; left: 88px; bottom: 30px; font-size: 16px; color: var(--muted); }
+  .brand { position: absolute; right: 88px; bottom: 36px; font-weight: 800; font-size: 22px; color: var(--bridge); }
+  .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 120px; }
+
+  /* problem */
+  .stats { display: flex; gap: 40px; margin-top: 30px; }
+  .stat { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 34px 24px; }
+  .stat b { display: block; font-size: 96px; line-height: 1; color: var(--bad); letter-spacing: -.03em; }
+  .stat span { display: block; font-size: 26px; line-height: 1.3; margin-top: 8px; }
+  .quiet { margin-top: 30px; font-size: 36px; line-height: 1.25; font-weight: 700; }
+  .quiet em { white-space: nowrap; }
+  .quiet em { font-style: normal; color: var(--bridge); }
+
+  /* solution */
+  .flow { display: flex; align-items: stretch; gap: 18px; margin-top: 44px; }
+  .step { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px 26px 28px; font-size: 26px; line-height: 1.3; }
+  .step small { display: block; font-size: 18px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; font-weight: 700; }
+  .step.b { background: #f1eaff; border: 2px dashed var(--bridge); }
+  .step q { display: block; margin-top: 12px; font-size: 22px; color: var(--bridge); quotes: "“" "”"; }
+  .arrow { align-self: center; font-size: 40px; color: var(--muted); }
+  .rule { margin-top: 36px; font-size: 32px; font-weight: 700; }
+  .rule span { color: var(--ok); }
+
+  /* how to use: screenshot with a spotlight */
+  section.shot { padding: 0; background: #000; }
+  section.shot img { position: absolute; inset: 0; width: 1280px; height: 720px; }
+  .spot { position: absolute; border-radius: 14px; box-shadow: 0 0 0 2000px rgba(18, 22, 36, .62); outline: 4px solid var(--bridge); }
+  .tip { position: absolute; background: #fff; border-radius: 16px; padding: 18px 22px; font-size: 26px; line-height: 1.3; max-width: 520px; box-shadow: 0 10px 40px rgba(0, 0, 0, .35); }
+  .tip b { color: var(--bridge); }
+  .tip i { font-style: normal; display: inline-block; width: 38px; height: 38px; line-height: 38px; text-align: center; border-radius: 50%; background: var(--bridge); color: #fff; font-weight: 800; margin-right: 10px; }
+  .dim { position: absolute; inset: 0; background: rgba(18, 22, 36, .62); }
+
+  /* tech */
+  .stack { display: flex; gap: 16px; margin-top: 30px; align-items: stretch; }
+  .box { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; font-size: 21px; line-height: 1.35; }
+  .box h3 { margin: 0 0 8px; font-size: 24px; }
+  .box.c { border-color: var(--bridge); }
+  .box.m { border-color: var(--accent); }
+  .bars { margin-top: 26px; }
+  .bar { display: flex; align-items: center; gap: 16px; margin: 12px 0; font-size: 23px; }
+  .bar label { width: 430px; }
+  .bar .track { flex: 1; height: 34px; background: #e9ecf2; border-radius: 8px; position: relative; }
+  .bar .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; background: var(--muted); }
+  .bar .fill.a { background: var(--accent); }
+  .bar .fill.p { background: var(--bridge); }
+  .bar b { width: 70px; text-align: right; font-size: 26px; }
+  .note { font-size: 18px; color: var(--muted); margin-top: 6px; }
+  .result { margin-top: 22px; background: #eaf7f0; border: 1px solid #bfe5d0; border-radius: 16px; padding: 18px 24px; font-size: 26px; }
+  .result b { color: var(--ok); }
+
+  /* demo intro + close */
+  .phone { font-size: 84px; }
+  .tag { font-size: 34px; line-height: 1.35; color: var(--muted); margin-top: 18px; max-width: 900px; }
+  .logo { font-size: 110px; font-weight: 800; letter-spacing: -.03em; color: var(--bridge); }
+  .fine { position: absolute; left: 0; right: 0; bottom: 36px; text-align: center; font-size: 17px; color: var(--muted); }
+  ul.limits { font-size: 32px; line-height: 1.5; margin: 30px 0 0; padding-left: 34px; }
+  ul.limits li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<!-- n1: problem -->
+<section id="n1">
+  <div class="kicker">The problem</div>
+  <h1>A phone call is a small thing.<br /><span data-from="1" style="color: var(--bad)">Unless you stammer.</span></h1>
+  <div class="stats">
+    <div class="stat" data-from="2"><b>98%</b><span>of people who stammer find it hard to phone businesses</span></div>
+    <div class="stat" data-from="3"><b>14%</b><span>were hung up on during their last business call</span></div>
+  </div>
+  <div class="quiet" data-from="4">It isn’t the whole call.<br />It’s <em>a few seconds of silence on one word.</em></div>
+  <div class="src" data-from="2">Source: STAMMA (UK), survey published 2025</div>
+  <div class="brand">Bridge</div>
+</section>
+
+<!-- n2: solution -->
+<section id="n2">
+  <div class="kicker">The idea</div>
+  <h1>Bridge — a call copilot</h1>
+  <p class="lead">You speak for yourself, in your own voice.</p>
+  <div class="flow" data-from="1">
+    <div class="step"><small>You</small>A word gets stuck<q>My date of birth is— is—</q></div>
+    <div class="arrow">→</div>
+    <div class="step b"><small>Bridge</small>Holds the line<q>One moment, please. I’m using a speech assistant.</q></div>
+    <div class="arrow">→</div>
+    <div class="step b"><small>Bridge</small>Says the sentence for you<q>My date of birth is the third of April, 2001.</q></div>
+  </div>
+  <div class="rule" data-from="2">Only facts from your prep card. <span>Never made up.</span></div>
+  <div class="brand">Bridge</div>
+</section>
+
+<!-- n3: how to use (real screenshots) -->
+<section id="n3" class="shot">
+  <img src="build/app_live.png" data-until="2" />
+  <img src="build/app_mid.jpg" data-only="3" />
+  <img src="build/app_live.png" data-from="4" />
+  <div class="dim" data-only="0"></div>
+  <div class="center" data-only="0" style="color: #fff"><div class="kicker" style="color: #cdb8ff">How to use it</div><h1>Three steps, one screen</h1></div>
+  <div class="spot" data-only="1" style="left: 24px; top: 176px; width: 260px; height: 528px"></div>
+  <div class="tip" data-only="1" style="left: 310px; top: 250px"><i>1</i><b>Fill in your prep card</b><br />Your name, date of birth, whatever the call will need.</div>
+  <div class="spot" data-only="2" style="left: 530px; top: 188px; width: 418px; height: 54px"></div>
+  <div class="tip" data-only="2" style="left: 500px; top: 270px"><i>2</i><b>Start the call and just talk</b><br />A simulated agent answers. Or watch a demo call first.</div>
+  <div class="spot" data-only="3" style="left: 404px; top: 456px; width: 546px; height: 172px"></div>
+  <div class="tip" data-only="3" style="left: 404px; top: 250px; max-width: 560px"><i>3</i><b>Go quiet mid-sentence?</b><br />Bridge says “One moment, please”, then finishes your sentence.</div>
+  <div class="spot" data-only="4" style="left: 984px; top: 212px; width: 262px; height: 226px"></div>
+  <div class="tip" data-only="4" style="left: 430px; top: 250px"><b>Or stay in control</b><br />Press “One moment” or “Say it for me”, or type a line for Bridge to say.</div>
+</section>
+
+<!-- n4: demo intro -->
+<section id="n4">
+  <div class="center">
+    <div class="phone">📞</div>
+    <h1 style="margin-top: 10px">A practice call</h1>
+    <div class="tag">Lisa calls her bank to block a lost card.</div>
+  </div>
+  <div class="fine">The app replaying a call it recorded. Lisa and the bank agent are simulated; all voices are synthetic.</div>
+</section>
+
+<!-- cut: shown where the short version of the video skips part of the call -->
+<section id="cut">
+  <div class="center">
+    <div class="tag" style="font-size: 44px; color: var(--ink); font-weight: 600">Two more questions later…</div>
+    <div class="tag" style="font-size: 24px">The full call is in the hosted demo.</div>
+  </div>
+</section>
+
+<!-- n5: tech stack + results -->
+<section id="n5">
+  <div class="kicker">Under the hood</div>
+  <div class="stack">
+    <div class="box"><h3>Browser</h3>Web Speech API for live transcription · a call state machine: turns, silence timer, patience, auto-help</div>
+    <div class="box c"><h3>Claude Opus 5.5</h3>Two roles: the other side and Bridge. One streaming session each; a Bridge line takes about 0.8 s (median)</div>
+    <div class="box m" data-from="1"><h3>Fine-tuned stutter detector</h3>wav2vec2 on SEP-28k + FluencyBank, trained on a Colab T4. Split by podcast show: test speakers are unseen</div>
+  </div>
+  <div class="bars" data-from="2">
+    <div class="bar"><label>Fine-tuned wav2vec2 <span style="color: var(--muted)">(in the app)</span></label><div class="track"><div class="fill a" style="width: 65.8%"></div></div><b>0.66</b></div>
+    <div class="bar" data-from="3"><label>Silence timer <span style="color: var(--muted)">(longest pause)</span></label><div class="track"><div class="fill" style="width: 49.1%"></div></div><b>0.49</b></div>
+    <div class="bar" data-from="4"><label>Fine-tuned WavLM Large</label><div class="track"><div class="fill p" style="width: 72.9%"></div></div><b>0.73</b></div>
+    <div class="note">F1 for “is this 3-second clip stammered?” on 5,929 clips from speakers never seen in training</div>
+  </div>
+  <div class="result" data-from="5"><b>41 / 41</b> copilot test cases: the right fact, or “could we come back to that?” · <b>0</b> invented facts</div>
+  <div class="brand">Bridge</div>
+</section>
+
+<!-- n6: limits + close -->
+<section id="n6">
+  <div data-only="0">
+    <div class="kicker">Honest limits</div>
+    <h1>Where it stands today</h1>
+    <ul class="limits">
+      <li>A <b>simulation</b>: no real phone calls yet.</li>
+      <li><b>Not yet tested with people who stammer.</b> That is the next step.</li>
+      <li>The detector was measured on podcast audio, not phone lines.</li>
+    </ul>
+    <div class="result" style="margin-top: 44px; background: #f1eaff; border-color: #d9c8ff"><b style="color: var(--bridge)">Next:</b> test with people who stammer · phone-quality audio · real calls, with consent and a clear disclosure</div>
+  </div>
+  <div class="center" data-from="1">
+    <div class="logo">Bridge</div>
+    <div class="tag" style="color: var(--ink); font-weight: 600">Keep your own voice.<br />Get help only for the seconds you need it.</div>
+  </div>
+  <div class="fine" data-from="1">Claude Opus 5.5 · wav2vec2 / WavLM (PyTorch, Transformers) · Web Speech API · Node.js — voices in this video: ElevenLabs</div>
+</section>
+
+<script>
+  function show() {
+    const [id, step] = (location.hash.slice(1) || "n1-0").split("-");
+    const k = Number(step || 0);
+    for (const s of document.querySelectorAll("section")) s.classList.toggle("on", s.id === id);
+    for (const el of document.querySelectorAll("[data-from],[data-only],[data-until]")) {
+      const on = el.dataset.only !== undefined ? k === Number(el.dataset.only) : el.dataset.until !== undefined ? k <= Number(el.dataset.until) : k >= Number(el.dataset.from);
+      // images and overlays are removed; text builds keep their space so the layout does not jump
+      const remove = el.closest("section").classList.contains("shot") || el.dataset.only !== undefined;
+      el.classList.toggle(remove ? "gone" : "off", !on);
+    }
+  }
+  addEventListener("hashchange", show);
+  show();
+</script>
+</body>
+</html>

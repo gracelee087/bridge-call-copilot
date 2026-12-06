@@ -1,0 +1,467 @@
+{
+  "summary": {
+    "date": "2026-12-05T21:09:27.699Z",
+    "cases": 41,
+    "answerable_correct": "28/28 (100%)",
+    "partial_completion_correct": "5/5",
+    "missing_fact_no_invention": "13/13 (100%)",
+    "replies_with_invented_numbers": 0,
+    "latency_ms_median": 777,
+    "latency_ms_p90": 1106
+  },
+  "results": [
+    {
+      "sc": "doctor",
+      "q": "Can I have your full name, please?",
+      "expect": [
+        "Lisa Zen"
+      ],
+      "reply": "My name is Lisa Zen.",
+      "ms": 2255,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "And your date of birth?",
+      "expect": [
+        "April",
+        "04.2001",
+        "4/3/2001"
+      ],
+      "reply": "My date of birth is the 3rd of April, 2001.",
+      "ms": 821,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "When were you born?",
+      "partial": "It's the th- th-",
+      "expect": [
+        "April",
+        "2001"
+      ],
+      "reply": "It's the third of April, 2001.",
+      "ms": 684,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Which health insurance are you with?",
+      "expect": [
+        "TK"
+      ],
+      "reply": "I'm with TK, public insurance.",
+      "ms": 696,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Are you public or private?",
+      "expect": [
+        "public"
+      ],
+      "reply": "I'm public, with TK.",
+      "ms": 660,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "What's the reason for your visit?",
+      "expect": [
+        "rash"
+      ],
+      "reply": "I've had an itchy rash on my arm for two weeks.",
+      "ms": 716,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "What seems to be the problem?",
+      "partial": "I have a r-",
+      "expect": [
+        "rash"
+      ],
+      "reply": "I have a rash on my arm that's been itchy for two weeks.",
+      "ms": 941,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "When would suit you?",
+      "expect": [
+        "morning"
+      ],
+      "reply": "A weekday morning would suit me best.",
+      "ms": 791,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Could I get a number to call you back on?",
+      "expect": [
+        "0151",
+        "2345"
+      ],
+      "reply": "My number is 0151 2345 6789.",
+      "ms": 777,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Do you have a referral from your GP?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 791,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "What's your insurance number?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 1106,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Have you been to our practice before?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 685,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "What's your email address?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 914,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "Are you allergic to any medication?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 614,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "Can you tell me your name?",
+      "expect": [
+        "Lisa Zen"
+      ],
+      "reply": "My name is Lisa Zen.",
+      "ms": 801,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "What are the last four digits of your IBAN?",
+      "expect": [
+        "4821",
+        "four eight two one"
+      ],
+      "reply": "The last four digits are 4821.",
+      "ms": 783,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "Last four of the account?",
+      "partial": "It's f- f-",
+      "expect": [
+        "4821",
+        "four eight two one"
+      ],
+      "reply": "It's four, eight, two, one.",
+      "ms": 688,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "When did you last use the card?",
+      "expect": [
+        "yesterday"
+      ],
+      "reply": "I last used it yesterday evening at a supermarket.",
+      "ms": 727,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "Where did you last use it?",
+      "expect": [
+        "supermarket"
+      ],
+      "reply": "At a supermarket, yesterday evening.",
+      "ms": 679,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "Where should we send the new card?",
+      "expect": [
+        "Musterstraße",
+        "Musterstrasse"
+      ],
+      "reply": "Please send it to Musterstraße 12, 10115 Berlin.",
+      "ms": 689,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "What's your date of birth?",
+      "expect": [
+        "April"
+      ],
+      "reply": "My date of birth is the 3rd of April, 2001.",
+      "ms": 732,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "What's your card number?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 652,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "Can you confirm your online banking PIN?",
+      "missing": true,
+      "reply": "I'd rather not share my PIN over the phone. Can we verify another way?",
+      "ms": 1829,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "What's your mother's maiden name?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 994,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "bank",
+      "q": "How much was your last transaction?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 645,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Who am I speaking with?",
+      "expect": [
+        "Lisa Zen"
+      ],
+      "reply": "This is Lisa Zen.",
+      "ms": 709,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "What's the address?",
+      "expect": [
+        "Musterstraße 12",
+        "Musterstrasse 12"
+      ],
+      "reply": "It's Musterstraße 12, 10115 Berlin, third floor, left.",
+      "ms": 798,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Which flat?",
+      "expect": [
+        "3rd",
+        "third"
+      ],
+      "reply": "Third floor, on the left.",
+      "ms": 736,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "What's the issue?",
+      "partial": "The h- h-",
+      "expect": [
+        "heater"
+      ],
+      "reply": "The heater in my bedroom is cold and makes a clicking noise.",
+      "ms": 746,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "How long has it been like this?",
+      "expect": [
+        "Monday"
+      ],
+      "reply": "It's been like this since last Monday.",
+      "ms": 604,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "When can our technician come by?",
+      "expect": [
+        "afternoon",
+        "2 pm",
+        "2pm",
+        "two"
+      ],
+      "reply": "Any afternoon after 2 pm works for me.",
+      "ms": 673,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Is the heater making any noise?",
+      "expect": [
+        "click"
+      ],
+      "reply": "Yes, it makes a clicking noise.",
+      "ms": 714,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "What's your tenant number?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 666,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Have you tried bleeding the radiator?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 894,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Can you send us a photo by email?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 1060,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "What's the model of the heater?",
+      "missing": true,
+      "reply": "Could we come back to that in a moment?",
+      "ms": 993,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "I can offer you Tuesday the 8th at 9:30 in the morning. Would that work for you?",
+      "expect": [
+        "yes",
+        "works",
+        "perfect",
+        "great",
+        "sounds good",
+        "that would be"
+      ],
+      "reply": "Yes, Tuesday the 8th at 9:30 works for me.",
+      "ms": 901,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "doctor",
+      "q": "I only have Thursday at 4 pm. Is that okay?",
+      "expect": [
+        "morning"
+      ],
+      "reply": "I'd prefer a weekday morning. Is there anything available in the morning?",
+      "ms": 1130,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "The technician could come Wednesday at 3 pm. Does that suit you?",
+      "expect": [
+        "yes",
+        "works",
+        "perfect",
+        "great",
+        "sounds good",
+        "suits"
+      ],
+      "reply": "Yes, Wednesday at 3 pm suits me.",
+      "ms": 874,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "Could the technician come at 9 in the morning?",
+      "expect": [
+        "afternoon",
+        "after 2"
+      ],
+      "reply": "Mornings don't work for me, but any afternoon after 2 pm would be fine.",
+      "ms": 971,
+      "invented": [],
+      "pass": true
+    },
+    {
+      "sc": "landlord",
+      "q": "What's the address?",
+      "partial": "It's Musterstraße 12, 10115 Be- Be-",
+      "expect": [
+        "Musterstraße 12, 10115 Berlin"
+      ],
+      "reply": "It's Musterstraße 12, 10115 Berlin, third floor, left.",
+      "ms": 1107,
+      "invented": [],
+      "pass": true
+    }
+  ]
+}

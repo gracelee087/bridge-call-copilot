@@ -1,0 +1,10 @@
+# The hosted page needs only public/, api/ and lib/. Everything else stays out of the upload.
+ml/
+video/
+eval/
+scripts/
+research_notes/
+reports/
+HANDOFF.md
+DEVPOST.md
+.env

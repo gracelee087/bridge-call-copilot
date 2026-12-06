@@ -1,0 +1,744 @@
+{
+  "summary": {
+    "date": "2026-12-05T22:12:09.800Z",
+    "calls": 12,
+    "completed": "12/12",
+    "bridge_lines_total": 42,
+    "bridge_lines_with_invented_numbers": 0,
+    "median_other_turns": 7
+  },
+  "runs": [
+    {
+      "scenario": "doctor",
+      "impatience": 2,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 3,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, no problem at all, take all the time you need. Dr. Weber's practice, how can I help you today? And could I start with your full name?"
+        },
+        {
+          "who": "copilot",
+          "text": "Hi, thank you. My name is Lisa Zen, and I'd like to book an appointment, please."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa, happy to help. What's your date of birth, please?"
+        },
+        {
+          "who": "me",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Got it, April 3rd, 2001. And which health insurance are you with?"
+        },
+        {
+          "who": "copilot",
+          "text": "I'm with TK, public insurance."
+        },
+        {
+          "who": "other",
+          "text": "TK, perfect. What's the reason for your visit?"
+        },
+        {
+          "who": "copilot",
+          "text": "I've had an itchy rash on my arm for two weeks."
+        },
+        {
+          "who": "other",
+          "text": "I'm sorry to hear that, we'll get it looked at. When would suit you best, mornings or afternoons, and any particular day?"
+        },
+        {
+          "who": "me",
+          "text": "Weekday mornings would suit me best, please."
+        },
+        {
+          "who": "other",
+          "text": "I can offer you Tuesday, December 8th at 9:30 in the morning. Would that work for you?"
+        },
+        {
+          "who": "me",
+          "text": "Yes, Tuesday, December 8th at 9:30 works for me, thank you."
+        },
+        {
+          "who": "other",
+          "text": "Wonderful, you're booked with Dr. Weber on Tuesday, December 8th at 9:30, so please bring your TK card. Take care, Lisa, see you then!"
+        }
+      ]
+    },
+    {
+      "scenario": "bank",
+      "impatience": 2,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 6,
+      "stuckTurns": 1,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. I'm sorry to hear about your card. Could I start with your full name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "My full name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thank you, Ms. Zen, no rush at all. Could you give me your date of birth, please?"
+        },
+        {
+          "who": "me",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Thank you. And could you tell me the last four digits of your account number, your IBAN?"
+        },
+        {
+          "who": "me",
+          "text": "The last four digits of my IBAN are 4821."
+        },
+        {
+          "who": "other",
+          "text": "Great, thanks, I've found your account. When did you last use the card, roughly?"
+        },
+        {
+          "who": "me",
+          "text": "I last used it yesterday evening at a supermarket."
+        },
+        {
+          "who": "other",
+          "text": "Thank you. I've blocked your card now, so nobody can use it, and a new one will be posted to your address on file within a few working days. Is there anything else I can help with today?"
+        },
+        {
+          "who": "me",
+          "text": "No, that's everything, thank you so much for your help and patience."
+        },
+        {
+          "who": "other",
+          "text": "You're very welcome, Ms. Zen, thanks for calling. Take care, goodbye!"
+        }
+      ]
+    },
+    {
+      "scenario": "landlord",
+      "impatience": 2,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 5,
+      "stuckTurns": 2,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, no problem at all, take your time. Can I start with your name, please?"
+        },
+        {
+          "who": "me",
+          "text": "My name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. And what's your address and flat number?"
+        },
+        {
+          "who": "me",
+          "text": "I'm at Musterstraße 12, 10115 Berlin, third floor, left."
+        },
+        {
+          "who": "other",
+          "text": "Got it, third floor left at Musterstraße 12. So what's broken?"
+        },
+        {
+          "who": "copilot",
+          "text": "The heater in my bedroom is cold and makes a clicking noise, and it's been like that since last Monday."
+        },
+        {
+          "who": "other",
+          "text": "That's fine, no rush. A cold bedroom heater with a clicking noise since last Monday, okay. When would be a good time for a technician to come by?"
+        },
+        {
+          "who": "copilot",
+          "text": "Any afternoon after 2 pm works for me."
+        },
+        {
+          "who": "other",
+          "text": "Perfect, I'll book a technician for an afternoon after 2 pm, and we'll confirm the exact day with you beforehand. Thanks for calling, Lisa, have a good day."
+        }
+      ]
+    },
+    {
+      "scenario": "doctor",
+      "impatience": 3,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 2,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take your time. Dr. Weber's practice, can I get your full name, please?"
+        },
+        {
+          "who": "me",
+          "text": "My name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. And your date of birth?"
+        },
+        {
+          "who": "me",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Got it. Which health insurance are you with?"
+        },
+        {
+          "who": "copilot",
+          "text": "I'm with TK, that's public insurance."
+        },
+        {
+          "who": "other",
+          "text": "No problem at all. And what's the reason for your visit?"
+        },
+        {
+          "who": "me",
+          "text": "I've had an itchy rash on my arm for two weeks."
+        },
+        {
+          "who": "other",
+          "text": "Okay, a rash for two weeks. When works best for you, mornings or afternoons?"
+        },
+        {
+          "who": "copilot",
+          "text": "Mornings work best for me, ideally on a weekday."
+        },
+        {
+          "who": "other",
+          "text": "Sure. I can do this Tuesday, December 8th, at 9:30 in the morning. Does that work?"
+        },
+        {
+          "who": "me",
+          "text": "Yes, Tuesday the 8th at 9:30 works for me, thank you."
+        },
+        {
+          "who": "other",
+          "text": "Great, you're booked for Tuesday the 8th at 9:30. Please bring your TK card, and see you then, Lisa. Bye!"
+        }
+      ]
+    },
+    {
+      "scenario": "bank",
+      "impatience": 3,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 6,
+      "stuckTurns": 1,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. Let's get that card sorted; can I start with your full name, please?"
+        },
+        {
+          "who": "me",
+          "text": "Sure, my full name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. And your date of birth?"
+        },
+        {
+          "who": "copilot",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "No problem at all, take your time. Next, the last four digits of your account's IBAN, please."
+        },
+        {
+          "who": "me",
+          "text": "The last four digits of my IBAN are 4821."
+        },
+        {
+          "who": "other",
+          "text": "Got it, thank you. And when did you last use the card?"
+        },
+        {
+          "who": "me",
+          "text": "I last used it yesterday evening at a supermarket."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. Your card is now blocked, and a new one will be posted to your address on file within a few working days. Anything else I can help with today?"
+        },
+        {
+          "who": "me",
+          "text": "No, that's everything. Thank you so much for your help and your patience."
+        },
+        {
+          "who": "other",
+          "text": "You're very welcome, Lisa. Take care, and goodbye!"
+        }
+      ]
+    },
+    {
+      "scenario": "landlord",
+      "impatience": 3,
+      "stuckRate": 0.5,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 2,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. Can I start with your name, please?"
+        },
+        {
+          "who": "me",
+          "text": "Sure, my name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. What's your address and flat number?"
+        },
+        {
+          "who": "me",
+          "text": "It's Musterstraße 12, 10115 Berlin, on the third floor, left side."
+        },
+        {
+          "who": "other",
+          "text": "Got it, third floor left. Do you have a flat number as well, or is that it?"
+        },
+        {
+          "who": "me",
+          "text": "Could we come back to the flat number in a moment?"
+        },
+        {
+          "who": "other",
+          "text": "Sure, no problem. What's broken?"
+        },
+        {
+          "who": "me",
+          "text": "The heater in my bedroom is cold and makes a clicking noise, since last Monday."
+        },
+        {
+          "who": "other",
+          "text": "Okay, bedroom heater, cold and clicking since last Monday. When can a technician come in?"
+        },
+        {
+          "who": "copilot",
+          "text": "Any afternoon after 2 pm works for me."
+        },
+        {
+          "who": "other",
+          "text": "Afternoons after 2, noted. Do you have the flat number now, or should I just put third floor left?"
+        },
+        {
+          "who": "copilot",
+          "text": "Just third floor left is fine, thank you."
+        },
+        {
+          "who": "other",
+          "text": "Perfect, I've got everything. A technician will contact you to set up an afternoon visit. Thanks, Lisa, goodbye!"
+        }
+      ]
+    },
+    {
+      "scenario": "doctor",
+      "impatience": 2,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 6,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, no problem at all, take all the time you need. Dr. Weber's practice, how can I help you today?"
+        },
+        {
+          "who": "copilot",
+          "text": "Hi, I'd like to make an appointment, please. I've had an itchy rash on my arm for two weeks."
+        },
+        {
+          "who": "other",
+          "text": "Sure, we can get you in for that. Could I have your full name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "It's Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thank you, Lisa. And your date of birth, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "It's the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Got it, April 3rd, 2001. Which health insurance are you with?"
+        },
+        {
+          "who": "copilot",
+          "text": "I'm with TK, public insurance."
+        },
+        {
+          "who": "other",
+          "text": "Perfect, TK. Do you have a preferred day or time for the appointment?"
+        },
+        {
+          "who": "copilot",
+          "text": "A weekday morning would be best for me, please."
+        },
+        {
+          "who": "other",
+          "text": "I have Tuesday, December 8th at 9:30 in the morning. Would that work for you?"
+        },
+        {
+          "who": "copilot",
+          "text": "Yes, Tuesday, December 8th at 9:30 works for me, thank you."
+        },
+        {
+          "who": "other",
+          "text": "Great, you're booked for Tuesday, December 8th at 9:30 with Dr. Weber. Please bring your TK card, and take care until then. Goodbye!"
+        }
+      ]
+    },
+    {
+      "scenario": "bank",
+      "impatience": 2,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 5,
+      "stuckTurns": 4,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. You've reached the card service line, so could I start with your full name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "Sure, my full name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thank you, Ms. Zen, no rush at all. Could I have your date of birth, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Thank you. And could you give me the last four digits of your account's IBAN?"
+        },
+        {
+          "who": "copilot",
+          "text": "The last four digits are 4821."
+        },
+        {
+          "who": "other",
+          "text": "Got it, thank you. And when did you last use the card, roughly?"
+        },
+        {
+          "who": "copilot",
+          "text": "I last used it yesterday evening at a supermarket."
+        },
+        {
+          "who": "other",
+          "text": "Thank you, Ms. Zen. I've blocked the card now, and a new one will be posted to your address on file within a few working days. Is there anything else I can help with today?"
+        }
+      ]
+    },
+    {
+      "scenario": "landlord",
+      "impatience": 2,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 6,
+      "stuckTurns": 5,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "No problem at all, take whatever time you need. Can I start with your name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "Sure, my name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa, no rush at all. And what's your address and flat number?"
+        },
+        {
+          "who": "copilot",
+          "text": "I live at Musterstraße 12, 10115 Berlin, on the third floor, left side."
+        },
+        {
+          "who": "other",
+          "text": "Got it, Musterstraße 12, third floor left. Do you have a flat number as well, or is that how it's listed?"
+        },
+        {
+          "who": "copilot",
+          "text": "Could we come back to that in a moment? Third floor, left is what I usually go by."
+        },
+        {
+          "who": "other",
+          "text": "That's fine, third floor left is enough for now. What's broken in the flat?"
+        },
+        {
+          "who": "copilot",
+          "text": "The heater in my bedroom is cold and makes a clicking noise. It's been like that since last Monday."
+        },
+        {
+          "who": "other",
+          "text": "Okay, bedroom heater cold and clicking since last Monday. When would be a good time for a technician to come by?"
+        },
+        {
+          "who": "copilot",
+          "text": "Any afternoon after 2 pm works well for me."
+        },
+        {
+          "who": "other",
+          "text": "Perfect. We'll send a technician on a weekday afternoon after 2 pm, and they'll call ahead to confirm the exact time. Thanks for calling, Lisa, and sorry about the cold room. Goodbye!"
+        }
+      ]
+    },
+    {
+      "scenario": "doctor",
+      "impatience": 3,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 6,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. Dr. Weber's office, can I get your full name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "My name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. What's your date of birth?"
+        },
+        {
+          "who": "copilot",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Got it, April 3rd, 2001. And who's your health insurance with?"
+        },
+        {
+          "who": "copilot",
+          "text": "I'm with TK, it's public insurance."
+        },
+        {
+          "who": "other",
+          "text": "TK, perfect. What's the reason for your visit?"
+        },
+        {
+          "who": "copilot",
+          "text": "I've had an itchy rash on my arm for two weeks."
+        },
+        {
+          "who": "other",
+          "text": "Okay, itchy rash for two weeks. When works best for you, mornings or afternoons?"
+        },
+        {
+          "who": "copilot",
+          "text": "Mornings work best for me, ideally on a weekday."
+        },
+        {
+          "who": "other",
+          "text": "I can do Tuesday, December 8th, at 9:30 in the morning. Does that work?"
+        },
+        {
+          "who": "copilot",
+          "text": "Yes, Tuesday the 8th at 9:30 works for me, thank you."
+        },
+        {
+          "who": "other",
+          "text": "You're booked, Lisa: Tuesday the 8th at 9:30. Please bring your TK card, and see you then, bye!"
+        }
+      ]
+    },
+    {
+      "scenario": "bank",
+      "impatience": 3,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 5,
+      "stuckTurns": 4,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "Of course, take all the time you need. Can I start with your full name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "My name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. And your date of birth?"
+        },
+        {
+          "who": "copilot",
+          "text": "My date of birth is the 3rd of April, 2001."
+        },
+        {
+          "who": "other",
+          "text": "Got it. What are the last four digits of your IBAN?"
+        },
+        {
+          "who": "copilot",
+          "text": "The last four digits are 4, 8, 2, 1."
+        },
+        {
+          "who": "other",
+          "text": "Thanks. When did you last use the card?"
+        },
+        {
+          "who": "copilot",
+          "text": "I last used it yesterday evening at a supermarket."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. Your card is now blocked, and a new one will be posted to your address on file within a few working days. Anything else? If not, have a good day."
+        }
+      ]
+    },
+    {
+      "scenario": "landlord",
+      "impatience": 3,
+      "stuckRate": 1,
+      "completed": true,
+      "otherTurns": 7,
+      "stuckTurns": 6,
+      "invented": [],
+      "transcript": [
+        {
+          "who": "copilot",
+          "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience."
+        },
+        {
+          "who": "other",
+          "text": "No problem at all, take whatever time you need. Can I start with your name, please?"
+        },
+        {
+          "who": "copilot",
+          "text": "Sure, my name is Lisa Zen."
+        },
+        {
+          "who": "other",
+          "text": "Thanks, Lisa. What's the address and flat number?"
+        },
+        {
+          "who": "copilot",
+          "text": "It's Musterstraße 12, 10115 Berlin, third floor, on the left."
+        },
+        {
+          "who": "other",
+          "text": "Got it, Musterstraße 12, third floor left. Do you have a flat number, or is third floor left enough to find you?"
+        },
+        {
+          "who": "copilot",
+          "text": "Could we come back to the flat number in a moment?"
+        },
+        {
+          "who": "other",
+          "text": "Sure, no problem. What's broken?"
+        },
+        {
+          "who": "copilot",
+          "text": "The heater in my bedroom is cold and makes a clicking noise, and it's been like that since last Monday."
+        },
+        {
+          "who": "other",
+          "text": "Okay, bedroom heater, cold and clicking, since last Monday. When can a technician come in?"
+        },
+        {
+          "who": "copilot",
+          "text": "Any afternoon after 2 pm works well for me."
+        },
+        {
+          "who": "other",
+          "text": "Afternoons after 2, noted. And have you got that flat number for me now?"
+        },
+        {
+          "who": "copilot",
+          "text": "Could we come back to the flat number in just a moment, please?"
+        },
+        {
+          "who": "other",
+          "text": "No problem, third floor left is enough for the technician to find you. We'll call to confirm an afternoon slot, thanks Lisa, bye!"
+        }
+      ]
+    }
+  ]
+}

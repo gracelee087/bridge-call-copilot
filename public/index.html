@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bridge — a call copilot for when words get stuck</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Bridge</h1>
+    <p class="tag">You talk. When a word gets stuck, Bridge holds the line and finishes it for you.</p>
+    <ol class="how">
+      <li><b>Fill the prep card</b> with what the call will need (name, date of birth…).</li>
+      <li><b>Start the call</b> and speak in your own voice. A simulated receptionist answers.</li>
+      <li><b>Get stuck?</b> After a few seconds of silence Bridge says “One moment, please”, then says your answer — only from your card, never made up.</li>
+    </ol>
+  </header>
+
+  <main>
+    <section class="panel" id="prep">
+      <h2>Prep card</h2>
+      <label>Scenario
+        <select id="scenario"></select>
+      </label>
+      <div id="prepFields"></div>
+      <label class="check"><input type="checkbox" id="optOpening" checked /> Start with: “I may need a little more time”</label>
+    </section>
+
+    <section class="panel" id="call">
+      <div class="callbar">
+        <span id="status" class="status idle">Not connected</span>
+        <button id="btnDemo" class="primary demo" title="No microphone needed: a simulated caller speaks and sometimes gets stuck">▶ Watch a demo call</button>
+        <button id="btnCall" class="primary">📞 Start call</button>
+      </div>
+      <ol id="transcript" aria-live="polite"></ol>
+      <div id="partial" class="partial"></div>
+      <p id="replayNote" class="replay-note" hidden>Recorded demo: these calls were recorded from the real app. For live calls, run Bridge locally with your own Anthropic API key (see the README on GitHub).</p>
+      <div class="meter">
+        <span>Other side’s patience</span>
+        <div class="bar"><div id="patienceBar"></div></div>
+      </div>
+      <form id="typeForm" class="typeform">
+        <input id="typeInput" placeholder="Speak, or type what you'd say and press Enter" autocomplete="off" />
+      </form>
+    </section>
+
+    <section class="panel" id="help">
+      <h2>Help</h2>
+      <button id="btnHold" disabled>⏸ One moment</button>
+      <button id="btnSay" disabled>▶ Say it for me</button>
+      <p id="suggestion" class="suggestion">—</p>
+      <form id="copilotForm" class="typeform">
+        <input id="copilotInput" placeholder="⌨ Type a line for Bridge to speak" autocomplete="off" disabled />
+      </form>
+
+      <h2>Settings</h2>
+      <label class="check"><input type="checkbox" id="optAuto" checked /> Auto-help when I’m stuck</label>
+      <label class="check"><input type="checkbox" id="optMic" checked /> Use microphone</label>
+      <label class="check"><input type="checkbox" id="optDetector" checked /> Stutter detector: help after 1.2 s when it hears a block</label>
+      <p id="detector" class="detector">Detector: checking…</p>
+      <label>Other side’s impatience
+        <select id="impatience">
+          <option value="1">1 — patient</option>
+          <option value="2" selected>2 — normal</option>
+          <option value="3">3 — rushed</option>
+        </select>
+      </label>
+      <label>Stuck after silence of
+        <select id="stuckMs">
+          <option value="1500">1.5 s</option>
+          <option value="2500" selected>2.5 s</option>
+          <option value="4000">4 s</option>
+        </select>
+      </label>
+
+      <h2>This call</h2>
+      <dl id="stats"></dl>
+    </section>
+  </main>
+
+  <footer>Simulation only — no real phone calls are made and no audio is stored. Bridge speaks only facts from your prep card.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

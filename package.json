@@ -1,0 +1,24 @@
+{
+  "name": "bridge-call-copilot",
+  "version": "1.0.0",
+  "description": "Bridge: a call copilot for when words get stuck (simulation)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js",
+    "smoke": "node scripts/smoke.mjs",
+    "test:ui": "node scripts/ui_test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "fast-sha256": "^1.3.0",
+    "json-schema-to-ts": "^3.1.1",
+    "standardwebhooks": "^1.3.0",
+    "ts-algebra": "^2.0.0"
+  },
+  "private": "true"
+}

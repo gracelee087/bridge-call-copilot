@@ -1,0 +1,175 @@
+1
+00:00:00,350 --> 00:00:03,950
+For most people, a phone call is a small thing.
+
+2
+00:00:04,030 --> 00:00:06,830
+For people who stammer, it often isn't.
+
+3
+00:00:07,150 --> 00:00:14,990
+In a 2025 survey by the UK charity STAMMA, 98% said phoning businesses is hard,
+
+4
+00:00:15,110 --> 00:00:18,910
+and 14% were hung up on during their last call.
+
+5
+00:00:18,990 --> 00:00:21,310
+The hard part isn't the whole call.
+
+6
+00:00:21,350 --> 00:00:24,830
+It's a few seconds of silence, on one word.
+
+7
+00:00:25,880 --> 00:00:27,880
+Bridge is a call copilot.
+
+8
+00:00:28,280 --> 00:00:30,920
+You speak for yourself, in your own voice.
+
+9
+00:00:31,400 --> 00:00:34,600
+When a word gets stuck, Bridge holds the line,
+
+10
+00:00:34,680 --> 00:00:39,080
+then says the sentence for you, using only the facts on your prep card.
+
+11
+00:00:39,160 --> 00:00:41,080
+It never makes anything up.
+
+12
+00:00:42,130 --> 00:00:43,690
+Here is how it works.
+
+13
+00:00:43,970 --> 00:00:50,450
+Before the call, fill in your prep card: your name, your date of birth, whatever the call will need.
+
+14
+00:00:50,770 --> 00:00:53,410
+Then start the call, and just talk.
+
+15
+00:00:53,970 --> 00:01:00,770
+If you go quiet in the middle of a sentence, Bridge says “one moment, please”, and then finishes your sentence.
+
+16
+00:01:01,090 --> 00:01:07,570
+You can also press “One moment” or “Say it for me” yourself, or type a line for Bridge to say.
+
+17
+00:01:08,620 --> 00:01:10,540
+Let's listen to a practice call.
+
+18
+00:01:10,860 --> 00:01:14,060
+Lisa is calling her bank to block a lost card.
+
+19
+00:01:14,768 --> 00:01:21,968
+[Bridge] Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience.
+
+20
+00:01:22,278 --> 00:01:29,638
+[Bank agent] Of course, take all the time you need. I'm sorry to hear about your card. Could I start with your full name, please?
+
+21
+00:01:30,358 --> 00:01:33,798
+[Lisa] My full name is Lisa Zen.
+
+22
+00:01:34,708 --> 00:01:38,868
+[Bank agent] Thank you, Ms. Zen. And could you give me your date of birth, please?
+
+23
+00:01:39,581 --> 00:01:43,181
+[Lisa] My date of birth is- is-
+
+24
+00:01:45,794 --> 00:01:48,834
+[Bridge] One moment, please. I'm using a speech assistant.
+
+25
+00:01:48,940 --> 00:01:52,620
+[Bridge] My date of birth is the third of April, 2001.
+
+26
+00:01:52,616 --> 00:01:58,536
+[Bank agent] Thank you. Next, could you tell me the last four digits of your IBAN, please? No rush.
+
+27
+00:01:59,254 --> 00:02:04,774
+[Lisa] The last four digits of my IBAN are four, eight, two, one.
+
+28
+00:02:05,691 --> 00:02:12,491
+[Bank agent] Got it, four-eight-two-one. And when did you last use the card, as far as you remember?
+
+29
+00:02:13,211 --> 00:02:17,051
+[Lisa] I last used the ca- ca-
+
+30
+00:02:19,662 --> 00:02:22,702
+[Bridge] One moment, please. I'm using a speech assistant.
+
+31
+00:02:22,797 --> 00:02:26,077
+[Bridge] I last used the card yesterday evening at a supermarket.
+
+32
+00:02:26,067 --> 00:02:36,627
+[Bank agent] Thank you, Ms. Zen, that's everything I need. I've blocked the card now, and a new one will be posted to your address within a few working days. Is there anything else I can help with today?
+
+33
+00:02:37,367 --> 00:02:43,367
+[Lisa] No, that's everything. Thank you so much for your help and your patience.
+
+34
+00:02:44,280 --> 00:02:48,120
+[Bank agent] You're very welcome, Ms. Zen. Take care, and have a good day.
+
+35
+00:02:49,694 --> 00:02:59,134
+Under the hood, Claude Opus 5.5 plays both the bank agent and Bridge, with streaming sessions that start answering in about one second.
+
+36
+00:02:59,454 --> 00:03:06,094
+To hear a stammer block, we fine-tuned a wav2vec2 speech model on the SEP-28k dataset.
+
+37
+00:03:06,574 --> 00:03:11,974
+On speakers it has never heard, it reaches an F1 score of 0.66.
+
+38
+00:03:12,254 --> 00:03:17,774
+A silence timer gets 0.49, which is no better than always answering yes.
+
+39
+00:03:18,094 --> 00:03:21,934
+A larger WavLM model reaches 0.73.
+
+40
+00:03:22,054 --> 00:03:29,374
+And in 41 test cases, Bridge gave the right fact, or asked to come back to it, and never invented one.
+
+41
+00:03:30,424 --> 00:03:32,664
+Bridge is a simulation today.
+
+42
+00:03:32,904 --> 00:03:37,744
+It has not yet been tested with people who stammer, and that is the next step.
+
+43
+00:03:38,104 --> 00:03:38,864
+Bridge.
+
+44
+00:03:39,144 --> 00:03:42,984
+Keep your own voice, and get help only for the seconds you need it.

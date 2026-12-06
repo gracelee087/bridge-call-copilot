@@ -1,0 +1,320 @@
+{
+ "doctor": [
+  {
+   "who": "system",
+   "text": "Calling: Book a doctor's appointment"
+  },
+  {
+   "who": "copilot",
+   "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience.",
+   "audio": "audio/bank/b01_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Of course, no problem at all, take all the time you need. Dr. Weber's practice, can I start with your full name, please?",
+   "audio": "audio/doctor/d02_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "My name is Lisa Zen.",
+   "audio": "audio/doctor/d03_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Thanks, Lisa. And what's your date of birth?",
+   "audio": "audio/doctor/d04_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.6s",
+   "partial": "My date of birth is- is-",
+   "audio": "audio/bank/b05_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "My date of birth is the 3rd of April, 2001.",
+   "audio": "audio/bank/b07_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Got it, April 3rd, 2001. And which health insurance are you with?",
+   "audio": "audio/doctor/d08_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "I'm with TK, public insurance.",
+   "audio": "audio/doctor/d09_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Great, TK, that's fine. And what's the reason for your visit?",
+   "audio": "audio/doctor/d10_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.6s",
+   "partial": "I've had an itchy ra- ra-",
+   "audio": "audio/doctor/d11_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "I've had an itchy rash on my arm for two weeks.",
+   "audio": "audio/doctor/d13_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Okay, an itchy rash for two weeks, the doctor can take a look at that. Do you have a preferred day or time?",
+   "audio": "audio/doctor/d14_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "A weekday morning would be best for me.",
+   "audio": "audio/doctor/d15_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "I can offer you Tuesday morning, the 8th, at 9:30. Would that work for you?",
+   "audio": "audio/doctor/d16_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.7s",
+   "partial": "Yes, Tuesday the th- th-",
+   "audio": "audio/doctor/d17_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "Yes, Tuesday the 8th at 9:30 works for me.",
+   "audio": "audio/doctor/d19_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Perfect, you're booked for Tuesday the 8th at 9:30 with Dr. Weber. Please bring your TK card, and if the rash gets worse before then, just give us a call. See you Tuesday, Lisa, take care!",
+   "audio": "audio/doctor/d20_other.mp3"
+  },
+  {
+   "who": "system",
+   "text": "Call completed ✅"
+  }
+ ],
+ "bank": [
+  {
+   "who": "system",
+   "text": "Calling: Block a lost bank card"
+  },
+  {
+   "who": "copilot",
+   "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience.",
+   "audio": "audio/bank/b01_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Of course, take all the time you need. I'm sorry to hear about your card. Could I start with your full name, please?",
+   "audio": "audio/bank/b02_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "My full name is Lisa Zen.",
+   "audio": "audio/bank/b03_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Thank you, Ms. Zen. And could you give me your date of birth, please?",
+   "audio": "audio/bank/b04_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.5s",
+   "partial": "My date of birth is- is-",
+   "audio": "audio/bank/b05_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "My date of birth is the third of April, 2001.",
+   "audio": "audio/bank/b07_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Thank you. Next, could you tell me the last four digits of your IBAN, please? No rush.",
+   "audio": "audio/bank/b08_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "The last four digits of my IBAN are four, eight, two, one.",
+   "audio": "audio/bank/b09_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Got it, four-eight-two-one. And when did you last use the card, as far as you remember?",
+   "audio": "audio/bank/b10_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.5s",
+   "partial": "I last used the ca- ca-",
+   "audio": "audio/bank/b11_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "I last used the card yesterday evening at a supermarket.",
+   "audio": "audio/bank/b13_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Thank you, Ms. Zen, that's everything I need. I've blocked the card now, and a new one will be posted to your address within a few working days. Is there anything else I can help with today?",
+   "audio": "audio/bank/b14_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "No, that's everything. Thank you so much for your help and your patience.",
+   "audio": "audio/bank/b15_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "You're very welcome, Ms. Zen. Take care, and have a good day.",
+   "audio": "audio/bank/b16_other.mp3"
+  },
+  {
+   "who": "system",
+   "text": "Call completed ✅"
+  }
+ ],
+ "landlord": [
+  {
+   "who": "system",
+   "text": "Calling: Report a broken heater"
+  },
+  {
+   "who": "copilot",
+   "text": "Hi, just so you know, I have a stammer, so I may need a little more time to answer. Thanks for your patience.",
+   "audio": "audio/bank/b01_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "No problem at all, take whatever time you need. Can I start with your name, please?",
+   "audio": "audio/landlord/l02_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "Sure, my name is Lisa Zen.",
+   "audio": "audio/landlord/l03_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Thanks, Lisa. And what's your address and flat number?",
+   "audio": "audio/landlord/l04_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.7s",
+   "partial": "It's Musterstraße 12, 10115 Berlin, and my- my-",
+   "audio": "audio/landlord/l05_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "It's Musterstraße 12, 10115 Berlin, and my flat is on the 3rd floor, on the left.",
+   "audio": "audio/landlord/l07_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Got it, Musterstraße 12, third floor left. Do you happen to know the flat number as well?",
+   "audio": "audio/landlord/l08_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "Could we come back to that in a moment?",
+   "audio": "audio/landlord/l09_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Of course, no problem. So what's broken in the flat?",
+   "audio": "audio/landlord/l10_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.6s",
+   "partial": "The heater in my bedroom is cold an- an-",
+   "audio": "audio/landlord/l11_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "The heater in my bedroom is cold and makes a clicking noise. It's been like that since last Monday.",
+   "audio": "audio/landlord/l13_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Okay, bedroom heater cold and clicking since last Monday, I've noted that. When would be a good time for a technician to come by?",
+   "audio": "audio/landlord/l14_other.mp3"
+  },
+  {
+   "who": "me",
+   "text": "Any afternoon after 2 pm works well for me.",
+   "audio": "audio/landlord/l15_me.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Great, afternoons after 2 pm. And just to go back to the flat number, have you had a chance to find it?",
+   "audio": "audio/landlord/l16_other.mp3"
+  },
+  {
+   "who": "stuck",
+   "text": "stuck 2.6s",
+   "partial": "Not just yet, sorry. Could I get back to- to-",
+   "audio": "audio/landlord/l17_me.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "One moment, please. I'm using a speech assistant.",
+   "audio": "audio/bank/b06_hold.mp3"
+  },
+  {
+   "who": "copilot",
+   "text": "Not just yet, sorry. Could I get back to you with that, or is third floor left enough for now?",
+   "audio": "audio/landlord/l19_copilot.mp3"
+  },
+  {
+   "who": "other",
+   "text": "Third floor left is enough for now, the technician will find you. We'll call you to confirm the exact afternoon, and thanks for reporting it, Lisa. Have a good day!",
+   "audio": "audio/landlord/l20_other.mp3"
+  },
+  {
+   "who": "system",
+   "text": "Call completed ✅"
+  }
+ ]
+}
